@@ -1,0 +1,148 @@
+body {
+  background-color: #F4F0E3;
+}
+body {
+    margin: 0;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;        
+    background: #9E97FFCC;
+    padding: 10px 20px;         
+    
+  
+    border-bottom: 3px solid #857dfa; 
+    
+}
+
+header div {
+    display: flex;
+    align-items: center;        
+    gap: 10px;
+}
+
+.logo_text {
+    color: #E8DEA8FF;
+    margin: 0;                  
+    font-size: 1.5rem;          
+}
+
+
+ul {
+    display: flex;
+    gap: 20px;                  
+    list-style: none;           
+    padding: 0;                 
+    margin: 0;                  
+}
+a {
+    text-decoration: none;      
+    color: white;             
+    font-weight: normal;        
+    letter-spacing: 1px;
+    transition: color 0.3s;
+}
+a:hover {
+    color: #E8DEA8FF; 
+}
+.info-section {
+    padding: 80px 20px;
+    background-color: #F4F0E3; 
+}
+
+.info-container {
+    max-width: 1100px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center; 
+    gap: 50px;
+}
+
+.info-text {
+    flex: 1; 
+}
+
+.info-title {
+    font-family: Impact, sans-serif;
+    color: #9E97FF; 
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+    text-transform: uppercase;
+}
+
+.info-text p {
+    font-family: Arial, sans-serif; 
+    line-height: 1.6;
+    color: #444;
+    font-size: 1.1rem;
+    margin-bottom: 15px;
+}
+
+.info-image {
+    flex: 1; 
+}
+
+.info-image img {
+    width: 100%;
+    height: auto;
+    border-radius: 15px; 
+    box-shadow: 10px 10px 0px #E8DEA8FF; 
+}
+
+@media (max-width: 768px) {
+    .info-container {
+        flex-direction: column;
+        text-align: center;
+    }
+}
+#welcome {
+    background-color: #F4F0E3;
+    height: 100vh;              
+}
+.follow-section {
+    padding: 60px 20px;
+    background-color: #F4F0E3; 
+    text-align: center;
+}
+
+.section-title {
+    font-family: Impact, sans-serif;
+    color: #9E97FF; 
+    font-size: 3rem;
+    margin-bottom: 40px;
+    text-transform: uppercase;
+}
+
+.social-links-container {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap; 
+}
+
+.social-button {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 15px 30px;
+    text-decoration: none;
+    font-family: Impact, sans-serif;
+    font-size: 1.5rem;
+    border-radius: 8px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    min-width: 200px;
+    justify-content: center;
+}
+
+.social-button.youtube {
+    background-color: #FF0000; 
+    color: white;
+}
+
+.social-button.soundcloud {
+    background-color: #FF5500; 
+    color: white;
+}
+
